@@ -1,0 +1,250 @@
+{
+  "hero": {
+    "name": "Ahamed Bazil",
+    "title": "DevOps & Cybersecurity Lead",
+    "tagline": "Cloud security, infrastructure and automation",
+    "bio": "I lead DevOps and cybersecurity in Bahrain. I build and run the cloud infrastructure that production systems depend on, and I make sure it stays secure, backed up and compliant.",
+    "location": "Bahrain",
+    "email": "ahamedbazil70@gmail.com",
+    "phone": "+973 3451 0369",
+    "linkedin": "https://www.linkedin.com/in/ahamed-bazil-mn",
+    "github": "",
+    "resumeUrl": "",
+    "profileImage": ""
+  },
+  "skills": [
+    {
+      "id": "1",
+      "title": "DevOps & Cloud Infrastructure",
+      "description": "Designing, hosting and running production platforms across AWS, Oracle Cloud, DigitalOcean and Contabo, with the region and provider chosen to match each client's data residency and budget.",
+      "technologies": [
+        "AWS",
+        "Oracle Cloud",
+        "DigitalOcean",
+        "Contabo",
+        "S3 + CloudFront"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "2",
+      "icon": "",
+      "title": "Cloud Security Architecture",
+      "description": "Designing and implementing secure cloud environments across Azure, AWS, and Oracle Cloud with focus on identity management and compliance.",
+      "technologies": [
+        "Azure",
+        "AWS",
+        "Oracle Cloud",
+        "Azure AD",
+        "IAM"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "CI/CD & Release Automation",
+      "description": "Pipelines that build, test and ship releases the same way every time, so deployments are routine instead of events.",
+      "technologies": [
+        "CI/CD",
+        "GitHub",
+        "Release Management",
+        "Rollback",
+        "Automation"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "4",
+      "icon": "",
+      "title": "Advanced Threat Detection",
+      "description": "Deploying SIEM, EDR/XDR, and NDR solutions to identify and neutralize security threats before they impact business operations.",
+      "technologies": [
+        "SIEM",
+        "EDR/XDR",
+        "Kaspersky",
+        "Symantec",
+        "Sophos"
+      ]
+    },
+    {
+      "id": "5",
+      "icon": "",
+      "title": "Enterprise Networking",
+      "description": "Managing complex network infrastructures with firewalls, VPNs, and load balancers ensuring optimal performance and security.",
+      "technologies": [
+        "FortiGate",
+        "Sophos",
+        "VPN",
+        "Load Balancers",
+        "CCNP"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Monitoring & Reliability",
+      "description": "Keeping platforms healthy: alerting, scheduled backups, tested restores and clean migrations between providers.",
+      "technologies": [
+        "CloudWatch",
+        "Backups",
+        "Disaster Recovery",
+        "Migrations",
+        "Uptime"
+      ],
+      "icon": ""
+    },
+    {
+      "id": "7",
+      "icon": "",
+      "title": "Compliance & Governance",
+      "description": "Implementing robust access controls, audit frameworks, and compliance measures to meet regulatory requirements.",
+      "technologies": [
+        "Netwrix",
+        "DLP",
+        "Audit Logging",
+        "CISSP",
+        "Risk Management"
+      ]
+    },
+    {
+      "id": "8",
+      "icon": "",
+      "title": "Incident Response",
+      "description": "Rapid threat assessment and mitigation with comprehensive disaster recovery and business continuity planning.",
+      "technologies": [
+        "IDR",
+        "DRP",
+        "Forensics",
+        "Backup Management",
+        "BCP"
+      ]
+    },
+    {
+      "id": "9",
+      "icon": "",
+      "title": "Vulnerability Management",
+      "description": "Proactive security through regular assessments, penetration testing, and systematic patch management processes.",
+      "technologies": [
+        "VA/VC",
+        "Patch Management",
+        "System Hardening",
+        "Pentesting"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Servers & Application Stack",
+      "description": "Linux server administration and the stack behind modern web apps: databases, queues, caches and hosting panels.",
+      "technologies": [
+        "Linux",
+        "PostgreSQL",
+        "Redis",
+        "Celery",
+        "WHM / cPanel"
+      ],
+      "icon": ""
+    }
+  ],
+  "experience": [
+    {
+      "id": "1",
+      "title": "DevOps & Cybersecurity Lead",
+      "company": "Veuz Concepts Company",
+      "location": "Bahrain",
+      "period": "December 2022 - Present",
+      "description": "Leading DevOps and cybersecurity across cloud and on-premises environments. I am responsible for secure, reliable infrastructure, threat detection and the day-to-day running of enterprise IT systems.",
+      "achievements": [
+        "Lead the DevOps and cybersecurity function across cloud and on-premises environments, covering availability, security and compliance",
+        "Host and operate production web platforms on AWS, Oracle Cloud, DigitalOcean and Contabo, choosing provider and region to meet each client's data residency needs",
+        "Deploy Django and React applications with PostgreSQL, Redis and Celery workers, with static frontends served through S3 and CloudFront",
+        "Build and maintain CI/CD pipelines so every release is repeatable, with a clear path to roll back",
+        "Run monitoring and alerting with CloudWatch, scheduled database backups and tested restores, and migrate workloads between providers with minimal downtime",
+        "Design and run Microsoft Azure environments, including Entra ID (Azure AD), Intune and cloud identity controls",
+        "Administer Microsoft 365 and Google Workspace, including tenant hardening and mailbox migrations, and run mail infrastructure such as Amazon SES gateways",
+        "Run network security on Sophos and FortiGate firewalls, including IPSec site-to-site VPNs, routers, switches and load balancers",
+        "Oversee endpoint protection and EDR/XDR with Kaspersky, Symantec and Sophos",
+        "Carry out vulnerability assessments and scanning, and follow findings through to remediation",
+        "Deploy and manage SIEM, NDR, IDR and DRP tooling for better threat visibility and response",
+        "Prepare and maintain evidence for third-party cybersecurity compliance, including Saudi Aramco SACS-210 requirements",
+        "Administer Linux servers, WHM/cPanel hosting and Odoo ERP servers for performance, data integrity and security"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "1",
+      "name": "AWS Solution Architect",
+      "icon": "🏆",
+      "category": "Cloud",
+      "image": ""
+    },
+    {
+      "id": "2",
+      "name": "IBM Cybersecurity Analyst Assessment",
+      "icon": "🔒",
+      "category": "Security",
+      "image": ""
+    },
+    {
+      "id": "3",
+      "name": "Fundamentals of Red Hat Enterprise Linux",
+      "icon": "🐧",
+      "category": "Systems",
+      "image": ""
+    },
+    {
+      "id": "4",
+      "name": "Introduction of Ethical Hacking",
+      "icon": "🎯",
+      "category": "Security",
+      "image": ""
+    },
+    {
+      "id": "5",
+      "name": "CISSP: Security and Risk Management",
+      "icon": "🛡️",
+      "category": "Security",
+      "image": ""
+    },
+    {
+      "id": "6",
+      "name": "Generic Online Technology in Cyber Security",
+      "icon": "💻",
+      "category": "Security",
+      "image": ""
+    },
+    {
+      "id": "7",
+      "name": "Introduction to Cybersecurity Tools & Cyber Attacks",
+      "icon": "⚔️",
+      "category": "Security",
+      "image": ""
+    },
+    {
+      "id": "8",
+      "name": "AWS Educate Introduction to Cloud 101",
+      "icon": "☁️",
+      "category": "Cloud",
+      "image": ""
+    },
+    {
+      "id": "9",
+      "name": "CISSP: Communication and Network Security",
+      "icon": "📡",
+      "category": "Network",
+      "image": ""
+    },
+    {
+      "id": "10",
+      "name": "CISSP: Security Architecture and Engineering",
+      "icon": "🏗️",
+      "category": "Architecture",
+      "image": ""
+    },
+    {
+      "id": "11",
+      "name": "CCNP",
+      "icon": "🌐",
+      "category": "Network",
+      "image": ""
+    }
+  ]
+}
